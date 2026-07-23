@@ -1,0 +1,36 @@
+{
+  "name": "pruebas-compras",
+  "version": "1.0.0",
+  "description": "Aplicación web básica de compras para pruebas de pipelines CI/CD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "ecommerce",
+    "pipeline",
+    "demo",
+    "prestashop"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ],
+    "collectCoverageFrom": [
+      "src/modules/**/*.service.js"
+    ]
+  }
+}

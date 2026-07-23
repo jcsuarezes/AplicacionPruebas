@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PruebasCompras - Carrito</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-top">
+        <div class="container">Shopping cart</div>
+      </div>
+      <div class="container header-main">
+        <a class="logo" href="/">Presta<span>Demo</span></a>
+        <nav class="nav-links">
+          <a href="/">Inicio</a>
+          <a href="/cart.html" class="active">Carrito</a>
+          <a href="/checkout.html">Checkout</a>
+          <a href="/login.html" id="login-link">Iniciar sesión</a>
+          <button class="btn btn-secondary hidden" id="logout-btn" type="button">Cerrar sesión</button>
+        </nav>
+        <div id="user-label">Invitado</div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h1>Carrito de compras</h1>
+        <div id="alert-container"></div>
+        <div id="cart-content"></div>
+        <p><a href="/">← Seguir comprando</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>PruebasCompras &copy; 2026</p>
+    </footer>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/cart.js"></script>
+  </body>
+</html>
