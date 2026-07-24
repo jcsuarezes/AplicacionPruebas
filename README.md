@@ -1,7 +1,7 @@
 # PruebasCompras
 
 Aplicación web básica de compras para pruebas de pipelines CI/CD. Inspirada en la estructura de la [demo de PrestaShop](https://demo.prestashop.com/#/en/front): catálogo, login, carrito y checkout.
-
+Hago un cambio desde ADO
 ## Características
 
 - **Login**: autenticación con usuario y contraseña.
